@@ -1,0 +1,8 @@
+# ReAct Agent — 核心依赖
+# 安装: pip install -r requirements.txt
+
+# OpenAI 兼容客户端 (用于调用 DeepSeek API)
+openai>=2.0.0
+
+# 环境变量管理 (从 .env 文件加载 API Key)
+python-dotenv>=1.0.0
